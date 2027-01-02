@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "154568104351",
+    "project_id": "gen-lang-client-0569414608",
+    "storage_bucket": "gen-lang-client-0569414608.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154568104351:android:8b127aa31ff031a25ec5aa",
+        "android_client_info": {
+          "package_name": "com.mehfil.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "154568104351-vtuo1uvcapl0552ibks7va76mom7obs6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzxrKb7u0YrIg9KhaFcNS4pakVL6g73Q0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "154568104351-vtuo1uvcapl0552ibks7va76mom7obs6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
